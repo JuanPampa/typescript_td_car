@@ -32,17 +32,18 @@ Ce projet est une simulation de **course de Formule 1** en **TypeScript**.
 
 ## 📁 Structure du projet
 
-src/
+typescript_td_car/
+├── src/
+│   ├── models/
+│   │   ├── Car.ts
+│   │   ├── Driver.ts
+│   │   └── Race.ts
+│   │
+│   └── index.ts
 │
-├── models/
-│ ├── Car.ts # Classe Car
-│ ├── Driver.ts # Classe Driver
-│ └── Race.ts # Classe Race<T>
-│
-├── utils/
-│ └── decorators.ts # Décorateurs (logger de méthodes)
-│
-└── index.ts # Point d’entrée de l’application
+├── package.json
+├── tsconfig.json
+└── README.md
 
 ---
 
@@ -50,5 +51,5 @@ src/
 
 ### 1. Cloner le projet
 ```bash
-git clone <url-du-repo>
-cd <nom-du-projet>
+git clone https://github.com/JuanPampa/typescript_td_car
+cd typescript_td_car
