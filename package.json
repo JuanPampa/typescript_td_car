@@ -1,0 +1,21 @@
+{
+  "name": "td_car_rendu",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx tsc",
+    "run": "node ./src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JuanPampa/typescript_td_car.git"
+  },
+  "author": "Jean-Edmond NELET",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JuanPampa/typescript_td_car/issues"
+  },
+  "homepage": "https://github.com/JuanPampa/typescript_td_car#readme"
+}
